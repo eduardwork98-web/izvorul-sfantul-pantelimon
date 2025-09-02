@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Izvorul „Sfântul Pantelimon” – Negulești, Neamț</title>
+  <style>
+    :root {
+      --bg: #f2f8f4;
+      --card: #ffffff;
+      --ink: #0e2a1f;
+      --accent: #2cc295;
+      --accent-2: #6df1d8;
+      --leaf: #1f7a53;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(120deg, var(--accent), var(--accent-2));
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 2.3rem; }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: var(--leaf);
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      padding: 1rem;
+      text-decoration: none;
+      transition: background .3s;
+    }
+    nav a:hover { background: var(--accent); }
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 2rem;
+    }
+    .card {
+      background: var(--card);
+      padding: 1.5rem;
+      border-radius: 16px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin-bottom: 2rem;
+    }
+    /* Slideshow */
+    .slideshow-container {
+      position: relative;
+      max-width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .mySlides { display: none; }
+    .mySlides img { width: 100%; border-radius: 12px; }
+    .prev, .next {
+      cursor: pointer;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      padding: 10px;
+      background: rgba(0,0,0,0.5);
+      color: white;
+      border-radius: 50%;
+      font-weight: bold;
+      user-select: none;
+    }
+    .next { right: 10px; }
+    .prev { left: 10px; }
+    .dots {
+      text-align: center;
+      margin-top: 10px;
+    }
+    .dot {
+      cursor: pointer;
+      height: 12px;
+      width: 12px;
+      margin: 0 4px;
+      background-color: #bbb;
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .active, .dot:hover { background-color: var(--accent); }
+    footer {
+      background: var(--leaf);
+      color: white;
+      text-align: center;
+      padding: 2rem;
+    }
+    .flag svg { height: 24px; vertical-align: middle; }
+    button.mood {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--accent);
+      color: white;
+      border: none;
+      padding: .6rem 1rem;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Izvorul „Sfântul Pantelimon” – Negulești</h1>
+    <p>Un loc de credință și natură, unde apa curge limpede și aduce sănătate</p>
+  </header>
+
+  <nav>
+    <a href="#despre">Despre izvor</a>
+    <a href="#legenda">Legenda</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#harta">Hartă</a>
+  </nav>
+
+  <main>
+    <section id="despre" class="card">
+      <h2>Despre izvor</h2>
+      <p>Izvorul „Sfântul Pantelimon” din Negulești, comuna Piatra Șoimului, este vestit pentru apa sa curată și rece. Tradiția spune că această apă „nu se strică” și rămâne mereu proaspătă. Ea trece printr-un filtru natural de argint, ceea ce îi conferă calități unice – fiind benefică pentru vedere, ten și pentru întregul organism.</p>
+      <p>Oamenii vin aici cu sticle și ulcioare pentru a lua „apa de argint”, considerată un dar al naturii. Mulți cred că rănile se vindecă mai repede, iar pielea rămâne mai luminoasă după spălarea cu această apă.</p>
+    </section>
+
+    <section id="legenda" class="card">
+      <h2>Legenda lui Ștefan cel Mare</h2>
+      <p>Se povestește că, în timpul unei campanii, oștenii lui Ștefan cel Mare au trecut prin aceste locuri și, istoviți de sete, au descoperit izvorul limpede. După ce au băut, au prins din nou putere. Voievodul a considerat această întâmplare un semn ceresc și a hotărât ca locul să fie păstrat cu respect și pomenire. De atunci, izvorul a rămas simbol de credință și nădejde.</p>
+    </section>
+
+    <section id="galerie" class="card">
+      <h2>Galerie foto</h2>
+      <div class="slideshow-container">
+        <div class="mySlides"><img src="https://lh3.googleusercontent.com/gps-cs-s/AC9h4nrcGY4-bDfuRLGKCFbteXGVrlAkG8lQe2x76-QFzoc7Ma0Hf8WIRengia0VdujYO-7INRlF3C7-c2W_nIsPduHVTh5YDWdRnw00tS4fncgU0omNpi1G5hNFqTeilCD3-0nSGNs=s680-w680-h510-rw" alt="Izvorul – vedere 1"></div>
+        <div class="mySlides"><img src="https://lh3.googleusercontent.com/gps-cs-s/AC9h4nr1z_npi3t_GyM5fYlPmX_zuq-LF_qqFIhNouDgmrgr4GUfHZJayoNaWPS3h_Wrkr-WkGDyBd6x_v6TKnzogw4xmPSzdf6g_vxg7ttNXNiWDqn0DXVa_StmQtxjBGYhTkIkuInoLIR8CTWY=s680-w680-h510-rw" alt="Izvorul – vedere 2"></div>
+        <div class="mySlides"><img src="https://lh3.googleusercontent.com/gps-cs-s/AC9h4noaJJc57mTXWk9BFY4Fcra1d4EhHLjC1V7greJFFIxTduawgmqSTpM3pEhvpJTXIBrSJ68n6ViZKyBNvUaZzAShwkfJ6gVaVb2WrKeuoRYioJ69ge9jawLxAA1cd8bXgcq9ZC-Bcg=s680-w680-h510-rw" alt="Izvorul – vedere 3"></div>
+        <div class="mySlides"><img src="https://lh3.googleusercontent.com/gps-cs-s/AC9h4nrFCew_424IVgo5g1tn70iXBkoY60bqB1mw7t3EaKmMlNZToD6V99bV0abqzI3P_by84vzMfEeFKI7qEExHTdULx6HYRAVlyd4Kn_Q__YGsze5voTG4HOeTlpzBImQrpS4ClqmKWg=s680-w680-h510-rw" alt="Izvorul – vedere 4"></div>
+        <div class="mySlides"><img src="https://lh3.googleusercontent.com/gps-cs-s/AC9h4nqO2eKGHJb9ikHbMBlopH6Lm0jXF27Y5wuzcnyZ4Fj_3zPJ41URXDzAvzZ0x0ymEOixqAoHZQDfhJtBsduktKGwXmf9K5aAW8EnaX-jUu5Nl5YctATR7VWL-IDoi3llchhxdr_DLg=s680-w680-h510-rw" alt="Izvorul – vedere 5"></div>
+        <a class="prev" onclick="plusSlides(-1)">❮</a>
+        <a class="next" onclick="plusSlides(1)">❯</a>
+      </div>
+      <div class="dots">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+        <span class="dot" onclick="currentSlide(4)"></span>
+        <span class="dot" onclick="currentSlide(5)"></span>
+      </div>
+    </section>
+
+    <section id="harta" class="card">
+      <h2>Localizare</h2>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2748.946092492221!2d26.453!3d46.882!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40b59b4cde60ff4d%3A0x2f43f2dfcf9fbf42!2sNegule%C8%99ti%2C%20Piatra%20%C8%98oimului%2C%20Neam%C8%9B!5e0!3m2!1sro!2sro!4v1695056400000!5m2!1sro!2sro" width="100%" height="300" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy"></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>Site realizat de <strong>Fundația de Conservare și Promovare a Patrimoniului Natural și Antropic al României</strong></p>
+    <p>© <span id="year"></span> Izvorul „Sfântul Pantelimon” – Negulești, Neamț</p>
+    <div class="flag" title="România">
+      <svg viewBox="0 0 3 2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="România">
+        <rect width="1" height="2" x="0" fill="#002B7F"/>
+        <rect width="1" height="2" x="1" fill="#FCD116"/>
+        <rect width="1" height="2" x="2" fill="#CE1126"/>
+      </svg>
+    </div>
+  </footer>
+
+  <button class="mood" id="mood">Schimbă tema</button>
+
+  <script>
+    // Tema Light/Dark
+    const root = document.documentElement;
+    const mood = document.getElementById('mood');
+    let light = true;
+    const setLight = () => {
+      root.style.setProperty('--bg', '#f2f8f4');
+      root.style.setProperty('--card', '#ffffff');
+      root.style.setProperty('--ink', '#0e2a1f');
+    };
+    const setDark = () => {
+      root.style.setProperty('--bg', '#0c1a13');
+      root.style.setProperty('--card', '#12271e');
+      root.style.setProperty('--ink', '#eaf7ef');
+    };
+    const toggleTheme = () => { light = !light; light ? setLight() : setDark(); };
+    mood.addEventListener('click', toggleTheme);
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Slideshow
+    let slideIndex = 1;
+    showSlides(slideIndex);
+    function plusSlides(n) { showSlides(slideIndex += n); }
+    function currentSlide(n) { showSlides(slideIndex = n); }
+    function showSlides(n) {
+      let i;
+      const slides = document.getElementsByClassName("mySlides");
+      const dots = document.getElementsByClassName("dot");
+      if (n > slides.length) {slideIndex = 1}
+      if (n < 1) {slideIndex = slides.length}
+      for (i = 0; i < slides.length; i++) { slides[i].style.display = "none"; }
+      for (i = 0; i < dots.length; i++) { dots[i].className = dots[i].className.replace(" active", ""); }
+      slides[slideIndex-1].style.display = "block";
+      dots[slideIndex-1].className += " active";
+    }
+  </script>
+</body>
+</html>
+
